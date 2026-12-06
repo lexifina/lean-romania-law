@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Re-check the structure faults and the dangling references against the Portal legislativ's own markup, with code
-separate from the build.
+separate from the build (fixed rules only).
 
     python3 recheck.py <faults.jsonl> <catalogue.jsonl> <out.jsonl> [--struct structure.jsonl] [--pause 2]
 

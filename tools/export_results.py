@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish the faults of lean-romania-law in results/ (re-run at every release).
+"""Publish the faults of lean-romania-law in results/ (fixed rules only; re-run at every release).
 
     python3 tools/export_results.py [repo_dir]
 
@@ -157,7 +157,8 @@ input,select{font:inherit;font-size:13px;padding:5px 9px;border:1px solid #d2d2d
            f"the words rely on the missing or repealed provision as current law. <b>Mechanical ({basis['mechanical']:,})</b>: "
            f"found by a fixed check of the words (an amount in old lei) and recorded, not proved. <b>Reading "
            f"({basis['reading']:,})</b>: found by one reading and confirmed by a second, independent reading; "
-           "recorded with the exact words, never marked proved.</p>",
+           "recorded with the exact words, never marked proved. Every logic fault was also read by hand against the Portal's "
+           "text, and the Constitutional Court faults by a third reader and by hand.</p>",
            "<h2>Totals</h2><table><tr><th>Family</th><th>Kind</th><th>What</th><th>Proved</th><th>Mechanical</th><th>Reading</th><th>All</th></tr>"]
     for s in summary:
         out.append(f"<tr><td>{esc(s['family'])}</td><td>{esc(s['kind'])}</td><td>{esc(KIND_EN.get(s['kind'], ''))}</td>"
