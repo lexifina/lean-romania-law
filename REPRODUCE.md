@@ -1,7 +1,7 @@
 # Reproduce
 
-Everything here is rebuilt from the consolidated texts by the programs in `tools/`. Python 3.11 or later; Lean 4.35
-(core only).
+Everything here is rebuilt from the consolidated texts and the inputs in `data/` by `lake build` and the programs in
+`tools/`. Python 3.11 or later; Lean 4.35 (core only).
 
 ## 1. Sources
 
@@ -32,17 +32,19 @@ findings to the words they struck. It writes `out/catalogue.jsonl`, `structure.j
 `python tools/make_check_rows.py out` turns the fixed checks that need a reader (two definitions of one term) into
 `out/cand_read_rows.jsonl`.
 
-## 3. Rules and reading faults
+## 3. Rules and reading faults (inputs)
 
-Each article in force is read once into typed rules (`Norm`: who, what, conditions, exceptions, quoting the words) and
-any faults the reading finds; every fault is then read again, independently, against the article's words, and kept
-only if that second reading confirms it; the faults whose kind can turn on the article's own number (references,
+Each article in force was read once into typed rules (`Norm`: who, what, conditions, exceptions, quoting the words) and
+any faults the reading found; every fault was then read again, independently, against the article's words, and kept
+only if that second reading confirmed it; the faults whose kind can turn on the article's own number (references,
 circular rules, drafting errors, logic) were read a third time with that number shown (`data/rules/verify.jsonl` holds
-the last verdict for each). Each reference that fails against the structure is read with its words and
-kept only if the words rely on the missing or repealed provision as current law. Each Constitutional Court finding is
-read against the subdivision's words, and the words still there are confirmed by a second reader and by hand. The
-programs that run these readings are not part of this repository; their outputs are (`data/rules/*.jsonl.zst`, read
-from `out/sections.jsonl.zst`), with the hand check in `data/screen.jsonl`.
+the last verdict for each). Each reference that fails against the structure was read with its words and
+kept only if the words rely on the missing or repealed provision as current law (`data/rules/triage.jsonl`). Each
+Constitutional Court finding was read against the subdivision's words, and the words still there were confirmed by a
+second reader and by hand (`data/rules/ccr_read.jsonl`, `ccr_review.jsonl`). The readings are in
+`data/rules/*.jsonl.zst` (`read` and `fill`: the rules and faults of each article of `out/sections.jsonl.zst`), with the
+hand check in `data/screen.jsonl` and the re-check against the Portal's markup in `data/recheck.jsonl`. From the
+official sources and these inputs, the programs below and `lake build` reproduce everything else.
 
 ## 4. Lean
 
@@ -56,7 +58,7 @@ lake build RoLaw.Structure RoLaw.Refs RoLaw.Faults
 tools/run_n.sh n.log           # the rules layer, in batches
 ```
 
-`tools/run_lake.sh` bounds the build's memory and retries; `tools/run_seq.sh` builds modules one at a time;
+`tools/run_lake.sh` retries the build until it passes; `tools/run_seq.sh` builds modules one at a time;
 `tools/run_n.sh` builds the rules modules in batches and deletes each batch's build outputs once it has passed
 (nothing imports a rules module but `RoLaw/Rules.lean`), so the whole layer is checked within a few hundred MB of disk.
 

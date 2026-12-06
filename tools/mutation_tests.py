@@ -34,7 +34,7 @@ def run(name, text, expect_ok, what):
     t0 = time.time()
     r = subprocess.run(["lake", "env", "lean", str(f)], cwd=P, capture_output=True, text=True, timeout=3600, env=ENV)
     ok = r.returncode == 0
-    err = next((ln for ln in (r.stdout + r.stderr).splitlines() if "error" in ln), "")[:220]
+    err = next((ln for ln in (r.stdout + r.stderr).splitlines() if "error" in ln), "")[:220].replace(f"{M}/", "")
     res = {"name": name, "what": what, "expect": "builds" if expect_ok else "fails", "built": ok,
            "pass": ok == expect_ok, "error": err, "secs": round(time.time() - t0, 1)}
     results.append(res)

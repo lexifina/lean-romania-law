@@ -75,9 +75,9 @@ lake build
 ```
 
 Lean 4.35, core only. No `sorry`, no axioms beyond Lean's standard ones, no `native_decide`. The full build compiles
-1,211 modules; `tools/run_lake.sh` bounds its memory, and it can be run in parts (a module of references,
-faults or rules needs only the kernel and the catalogue buckets it imports). Rebuilding the generated layers from the
-sources: [REPRODUCE.md](REPRODUCE.md).
+1,211 modules; `tools/run_lake.sh` retries it until it passes, and it can be run in parts (a module of
+references, faults or rules needs only the kernel and the catalogue buckets it imports). Rebuilding the generated layers
+from the sources and the inputs in `data/`: [REPRODUCE.md](REPRODUCE.md).
 
 ## Limits
 
@@ -101,3 +101,8 @@ A finding of the Constitutional Court is matched to the words it struck as the P
 only read a provision in a certain way ("în interpretarea ...", "în măsura în care ...") are not counted as faults. The
 consolidated text is the Portal's; where it differs from the text published in the Monitorul Oficial, the published
 text prevails.
+
+## Licence
+
+CC0 1.0 Universal (public domain dedication); see `LICENSE`. The legal texts quoted are official texts, which Romanian
+law excludes from copyright protection (Legea nr. 8/1996, art. 9 lit. b)).
