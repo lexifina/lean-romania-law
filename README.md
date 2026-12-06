@@ -102,6 +102,15 @@ only read a provision in a certain way ("în interpretarea ...", "în măsura î
 consolidated text is the Portal's; where it differs from the text published in the Monitorul Oficial, the published
 text prevails.
 
+## More
+
+- [Blog post](https://lexifina.com/blog/logical-errors-in-romanian-law): the logic faults found while writing Romanian law in Lean, and a bill on disability benefits linted in Lean and fixed step by step
+- [Visualisations](visualisations/): charts of the faults found
+
+## Video
+
+https://github.com/user-attachments/assets/ac91ae35-cd0a-4ce4-8cf5-58f749d25d89
+
 ## Licence
 
 CC0 1.0 Universal (public domain dedication); see `LICENSE`. The legal texts quoted are official texts, which Romanian
