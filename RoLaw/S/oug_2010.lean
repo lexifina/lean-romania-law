@@ -1,0 +1,13 @@
+import RoLaw.S.oug_2010.P0
+import RoLaw.Kernel.Index
+
+namespace RoLaw.S.oug_2010
+open RoLaw
+
+/-- Every act of kind `oug` of 2010 held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«oug-2010-1».act, «oug-2010-2».act, «oug-2010-3».act, «oug-2010-4».act, «oug-2010-5».act, «oug-2010-6».act, «oug-2010-8».act, «oug-2010-10».act, «oug-2010-11».act, «oug-2010-12».act, «oug-2010-13».act, «oug-2010-14».act, «oug-2010-15».act, «oug-2010-16».act, «oug-2010-17».act, «oug-2010-19».act, «oug-2010-20».act, «oug-2010-21».act, «oug-2010-22».act, «oug-2010-23».act, «oug-2010-24».act, «oug-2010-25».act, «oug-2010-26».act, «oug-2010-27».act, «oug-2010-28».act, «oug-2010-29».act, «oug-2010-30».act, «oug-2010-32».act, «oug-2010-33».act, «oug-2010-34».act, «oug-2010-35».act, «oug-2010-36».act, «oug-2010-37».act, «oug-2010-38».act, «oug-2010-39».act, «oug-2010-40».act, «oug-2010-41».act, «oug-2010-42».act, «oug-2010-43».act, «oug-2010-44».act, «oug-2010-45».act, «oug-2010-46».act, «oug-2010-48».act, «oug-2010-49».act, «oug-2010-50».act, «oug-2010-51».act, «oug-2010-52».act, «oug-2010-53».act, «oug-2010-54».act, «oug-2010-55».act, «oug-2010-56».act, «oug-2010-57».act, «oug-2010-58».act, «oug-2010-59».act, «oug-2010-60».act, «oug-2010-61».act, «oug-2010-62».act, «oug-2010-63».act, «oug-2010-64».act, «oug-2010-65».act, «oug-2010-67».act, «oug-2010-68».act, «oug-2010-69».act, «oug-2010-70».act, «oug-2010-71».act, «oug-2010-72».act, «oug-2010-73».act, «oug-2010-74».act, «oug-2010-75».act, «oug-2010-76».act, «oug-2010-77».act, «oug-2010-78».act, «oug-2010-79».act, «oug-2010-80».act, «oug-2010-81».act, «oug-2010-82».act, «oug-2010-83».act, «oug-2010-84».act, «oug-2010-85».act, «oug-2010-86».act, «oug-2010-87».act, «oug-2010-88».act, «oug-2010-89».act, «oug-2010-90».act, «oug-2010-93».act, «oug-2010-94».act, «oug-2010-95».act, «oug-2010-96».act, «oug-2010-97».act, «oug-2010-98».act, «oug-2010-99».act, «oug-2010-100».act, «oug-2010-101».act, «oug-2010-102».act, «oug-2010-105».act, «oug-2010-106».act, «oug-2010-107».act, «oug-2010-109».act, «oug-2010-110».act, «oug-2010-111».act, «oug-2010-112».act, «oug-2010-113».act, «oug-2010-114».act, «oug-2010-115».act, «oug-2010-116».act, «oug-2010-117».act, «oug-2010-118».act, «oug-2010-119».act, «oug-2010-120».act, «oug-2010-121».act, «oug-2010-123».act, «oug-2010-124».act, «oug-2010-125».act, «oug-2010-126».act, «oug-2010-127».act, «oug-2010-129».act, «oug-2010-130».act, «oug-2010-131».act, «oug-2010-132».act, «oug-2010-133».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete RoLaw.S.oug_2010.cat : RoLaw.Act under RoLaw.S.oug_2010
+
+end RoLaw.S.oug_2010

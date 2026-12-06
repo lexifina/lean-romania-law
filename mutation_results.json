@@ -1,0 +1,164 @@
+[
+ {
+  "name": "index-control",
+  "what": "RoLaw/S/og_2001.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 0.5
+ },
+ {
+  "name": "index-drop",
+  "what": "og_2001: cat leaves out \u00abog-2001-1\u00bb.act",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "index-drop.lean:11:0: error: #index_complete: RoLaw.S.og_2001.cat leaves out RoLaw.S.og_2001.\u00abog-2001-1\u00bb.act",
+  "secs": 0.5
+ },
+ {
+  "name": "index-dup",
+  "what": "og_2001: cat lists \u00abog-2001-1\u00bb.act twice",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "index-dup.lean:11:0: error: #index_complete: RoLaw.S.og_2001.cat lists a declaration twice",
+  "secs": 0.5
+ },
+ {
+  "name": "ref-control",
+  "what": "RoLaw/R/R0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 1.6
+ },
+ {
+  "name": "ref-path",
+  "what": "RoLaw/R/R0.lean: target path alin-1 -> ZZZ",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-path.lean:418:42: error: Tactic `decide` proved that the proposition",
+  "secs": 1.0
+ },
+ {
+  "name": "ref-pos",
+  "what": "RoLaw/R/R0.lean: target position 0 -> 1",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-pos.lean:418:42: error: Tactic `decide` proved that the proposition",
+  "secs": 1.0
+ },
+ {
+  "name": "ref-act",
+  "what": "RoLaw/R/R0.lean: target act constitutie-1991 -> lei-0-1900",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-act.lean:418:42: error: Tactic `decide` proved that the proposition",
+  "secs": 1.0
+ },
+ {
+  "name": "ref-live-control",
+  "what": "reference to lege-1990-31 art. 7 alin-0 (in force)",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 0.5
+ },
+ {
+  "name": "ref-repealed",
+  "what": "reference to lege-1990-31 art. 7 lit-f^1 (repealed)",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-repealed.lean:4:184: error: Tactic `decide` proved that the proposition",
+  "secs": 0.5
+ },
+ {
+  "name": "status-control",
+  "what": "bucket lege_1990 rebuilt in one file, reference to a subdivision in force",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 1.2
+ },
+ {
+  "name": "status-flip",
+  "what": "same, with lege-1990-31 art. 7 alin-0 marked repealed",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "status-flip.lean:664:183: error: Tactic `decide` proved that the proposition",
+  "secs": 1.1
+ },
+ {
+  "name": "fault-control",
+  "what": "RoLaw/F/F0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 1.4
+ },
+ {
+  "name": "fault-noart",
+  "what": "no-article fault on cod-1887-comercial made to name art. 490, which it has",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-noart.lean:133:46: error: Tactic `decide` proved that the proposition",
+  "secs": 0.5
+ },
+ {
+  "name": "fault-inactive",
+  "what": "a repealed-subdivision fault made to point at the article's caput (in force)",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-inactive.lean:133:46: error: Tactic `decide` proved that the proposition",
+  "secs": 1.0
+ },
+ {
+  "name": "fault-count",
+  "what": "the count of proved faults off by one",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-count.lean:135:72: error: Tactic `decide` proved that the proposition",
+  "secs": 1.4
+ },
+ {
+  "name": "cov-control",
+  "what": "RoLaw/N/cod_1880s/N0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 1.2
+ },
+ {
+  "name": "cov-drop",
+  "what": "RoLaw/N/cod_1880s/N0.lean: one subdivision in force left out of a coverage",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "cov-drop.lean:881:3072: error: Tactic `decide` proved that the proposition",
+  "secs": 1.0
+ },
+ {
+  "name": "cov-ref",
+  "what": "RoLaw/N/cod_1880s/N0.lean: a rule cites article position 99999",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "cov-ref.lean:882:3072: error: Tactic `decide` proved that the proposition",
+  "secs": 0.9
+ }
+]

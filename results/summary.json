@@ -1,0 +1,154 @@
+{
+ "faults": 7144,
+ "by_family": {
+  "reference": 1436,
+  "structure": 75,
+  "text": 538,
+  "logic": 23,
+  "currency": 5072
+ },
+ "by_basis": {
+  "proved": 1394,
+  "mechanical": 311,
+  "reading": 5439
+ },
+ "featured": 4,
+ "rows": [
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "proved": 162,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 162
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "proved": 1157,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 1157
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 117,
+   "all": 117
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "proved": 27,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 27
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateArticle",
+   "proved": 2,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 2
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "proved": 42,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 42
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "proved": 4,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 4
+  },
+  {
+   "family": "text",
+   "kind": "draftingError",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 538,
+   "all": 538
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 3,
+   "all": 3
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 2,
+   "all": 2
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 9,
+   "all": 9
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 9,
+   "all": 9
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 2035,
+   "all": 2035
+  },
+  {
+   "family": "currency",
+   "kind": "heldUnconstitutional",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 20,
+   "all": 20
+  },
+  {
+   "family": "currency",
+   "kind": "staleCurrency",
+   "proved": 0,
+   "mechanical": 311,
+   "reading": 0,
+   "all": 311
+  },
+  {
+   "family": "currency",
+   "kind": "staleName",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 1200,
+   "all": 1200
+  },
+  {
+   "family": "currency",
+   "kind": "sunset",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 1506,
+   "all": 1506
+  }
+ ]
+}

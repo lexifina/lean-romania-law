@@ -1,0 +1,14 @@
+import RoLaw.S.lege_1996.P0
+import RoLaw.S.lege_1996.P1
+import RoLaw.Kernel.Index
+
+namespace RoLaw.S.lege_1996
+open RoLaw
+
+/-- Every act of kind `lege` of 1996 held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«lege-1996-2».act, «lege-1996-3».act, «lege-1996-5».act, «lege-1996-6».act, «lege-1996-7».act, «lege-1996-8».act, «lege-1996-9».act, «lege-1996-10».act, «lege-1996-12».act, «lege-1996-13».act, «lege-1996-14».act, «lege-1996-15».act, «lege-1996-16».act, «lege-1996-17».act, «lege-1996-18».act, «lege-1996-19».act, «lege-1996-20».act, «lege-1996-21».act, «lege-1996-22».act, «lege-1996-23».act, «lege-1996-24».act, «lege-1996-25».act, «lege-1996-27».act, «lege-1996-28».act, «lege-1996-29».act, «lege-1996-30».act, «lege-1996-31».act, «lege-1996-32».act, «lege-1996-33».act, «lege-1996-34».act, «lege-1996-35».act, «lege-1996-36».act, «lege-1996-37».act, «lege-1996-38».act, «lege-1996-39».act, «lege-1996-40».act, «lege-1996-41».act, «lege-1996-43».act, «lege-1996-44».act, «lege-1996-45».act, «lege-1996-46».act, «lege-1996-47».act, «lege-1996-48».act, «lege-1996-50».act, «lege-1996-51».act, «lege-1996-53».act, «lege-1996-57».act, «lege-1996-58».act, «lege-1996-59».act, «lege-1996-60».act, «lege-1996-61».act, «lege-1996-62».act, «lege-1996-63».act, «lege-1996-64».act, «lege-1996-65».act, «lege-1996-66».act, «lege-1996-67».act, «lege-1996-68».act, «lege-1996-69».act, «lege-1996-70».act, «lege-1996-71».act, «lege-1996-72».act, «lege-1996-73».act, «lege-1996-74».act, «lege-1996-76».act, «lege-1996-77».act, «lege-1996-78».act, «lege-1996-79».act, «lege-1996-80».act, «lege-1996-81».act, «lege-1996-82».act, «lege-1996-83».act, «lege-1996-84».act, «lege-1996-85».act, «lege-1996-86».act, «lege-1996-87».act, «lege-1996-88».act, «lege-1996-89».act, «lege-1996-90».act, «lege-1996-91».act, «lege-1996-92».act, «lege-1996-93».act, «lege-1996-94».act, «lege-1996-95».act, «lege-1996-96».act, «lege-1996-97».act, «lege-1996-99».act, «lege-1996-100».act, «lege-1996-101».act, «lege-1996-103».act, «lege-1996-104».act, «lege-1996-105».act, «lege-1996-106».act, «lege-1996-107».act, «lege-1996-108».act, «lege-1996-109».act, «lege-1996-110».act, «lege-1996-111».act, «lege-1996-112».act, «lege-1996-113».act, «lege-1996-114».act, «lege-1996-115».act, «lege-1996-116».act, «lege-1996-117».act, «lege-1996-119».act, «lege-1996-120».act, «lege-1996-121».act, «lege-1996-122».act, «lege-1996-123».act, «lege-1996-124».act, «lege-1996-126».act, «lege-1996-127».act, «lege-1996-128».act, «lege-1996-129».act, «lege-1996-130».act, «lege-1996-131».act, «lege-1996-132».act, «lege-1996-133».act, «lege-1996-134».act, «lege-1996-135».act, «lege-1996-136».act, «lege-1996-137».act, «lege-1996-138».act, «lege-1996-139».act, «lege-1996-140».act, «lege-1996-141».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete RoLaw.S.lege_1996.cat : RoLaw.Act under RoLaw.S.lege_1996
+
+end RoLaw.S.lege_1996

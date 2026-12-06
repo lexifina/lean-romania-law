@@ -1,0 +1,255 @@
+import RoLaw.Kernel.Basic
+
+namespace RoLaw.S.lege_2022
+open RoLaw
+
+noncomputable def «lege-2022-367».a0 : Art := ⟨"1", .inForce, [("alin-0", .inForce), ("pct-1", .inForce), ("pct-2", .inForce), ("pct-2/lit-a", .inForce), ("pct-2/lit-b", .inForce), ("pct-2/lit-c", .inForce), ("pct-3", .inForce), ("pct-4", .inForce), ("pct-5", .inForce), ("pct-6", .inForce), ("pct-7", .inForce), ("pct-8", .inForce), ("pct-9", .inForce), ("pct-10", .inForce), ("pct-11", .inForce), ("pct-12", .inForce), ("pct-13", .inForce), ("pct-14", .inForce), ("pct-15", .inForce), ("pct-16", .inForce), ("pct-17", .inForce), ("pct-18", .inForce), ("pct-19", .inForce), ("pct-20", .inForce), ("pct-21", .inForce), ("pct-22", .inForce), ("pct-23", .inForce), ("pct-24", .inForce), ("pct-25", .inForce), ("pct-25/lit-a", .inForce), ("pct-25/lit-b", .inForce), ("pct-25/lit-b/pct-i", .inForce), ("pct-25/lit-b/pct-ii", .inForce), ("pct-25/lit-b/pct-iii", .inForce), ("pct-26", .inForce), ("pct-27", .inForce), ("pct-28", .inForce), ("pct-29", .inForce), ("pct-30", .inForce), ("pct-31", .inForce), ("pct-32", .inForce)]⟩
+noncomputable def «lege-2022-367».a1 : Art := ⟨"2", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a2 : Art := ⟨"3", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a3 : Art := ⟨"4", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a4 : Art := ⟨"5", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a5 : Art := ⟨"6", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-1/lit-g", .inForce), ("alin-1/lit-h", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a6 : Art := ⟨"7", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a7 : Art := ⟨"8", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a8 : Art := ⟨"9", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a9 : Art := ⟨"10", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a10 : Art := ⟨"11", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a11 : Art := ⟨"12", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a12 : Art := ⟨"13", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a13 : Art := ⟨"14", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce)]⟩
+noncomputable def «lege-2022-367».a14 : Art := ⟨"15", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a15 : Art := ⟨"16", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a16 : Art := ⟨"17", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a17 : Art := ⟨"18", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a18 : Art := ⟨"19", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a19 : Art := ⟨"20", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-3/lit-a", .inForce), ("alin-3/lit-b", .inForce), ("alin-3/lit-c", .inForce), ("alin-3/lit-d", .inForce), ("alin-3/lit-e", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a20 : Art := ⟨"21", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a21 : Art := ⟨"22", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a22 : Art := ⟨"23", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a23 : Art := ⟨"24", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a24 : Art := ⟨"25", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-1/lit-g", .inForce), ("alin-1/lit-h", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce)]⟩
+noncomputable def «lege-2022-367».a25 : Art := ⟨"26", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a26 : Art := ⟨"27", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a27 : Art := ⟨"28", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a28 : Art := ⟨"29", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a29 : Art := ⟨"30", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a30 : Art := ⟨"31", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-c/pct-i", .inForce), ("alin-1/lit-c/pct-ii", .inForce), ("alin-1/lit-c/pct-iii", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a31 : Art := ⟨"32", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a32 : Art := ⟨"33", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a33 : Art := ⟨"34", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a34 : Art := ⟨"35", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a35 : Art := ⟨"36", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a36 : Art := ⟨"37", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a37 : Art := ⟨"38", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a38 : Art := ⟨"39", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a39 : Art := ⟨"40", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a40 : Art := ⟨"41", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a41 : Art := ⟨"42", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a42 : Art := ⟨"43", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a43 : Art := ⟨"44", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a44 : Art := ⟨"45", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce), ("alin-2/lit-e", .inForce), ("alin-2/lit-f", .inForce)]⟩
+noncomputable def «lege-2022-367».a45 : Art := ⟨"46", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a46 : Art := ⟨"47", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a47 : Art := ⟨"48", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a48 : Art := ⟨"49", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a49 : Art := ⟨"50", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a50 : Art := ⟨"51", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a51 : Art := ⟨"52", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce), ("alin-2/lit-e", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a52 : Art := ⟨"53", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a53 : Art := ⟨"54", .inForce, [("alin-1", .inForce), ("alin-1/pct-A", .inForce), ("alin-1/pct-A/lit-a", .inForce), ("alin-1/pct-A/lit-b", .inForce), ("alin-1/pct-A/lit-c", .inForce), ("alin-1/pct-A/lit-d", .inForce), ("alin-1/pct-B", .inForce), ("alin-1/pct-B/lit-a", .inForce), ("alin-1/pct-B/lit-b", .inForce), ("alin-1/pct-B/lit-c", .inForce), ("alin-1/pct-C", .inForce), ("alin-1/pct-C/lit-a", .inForce), ("alin-1/pct-C/lit-b", .inForce), ("alin-1/pct-C/lit-c", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a54 : Art := ⟨"55", .inForce, [("alin-0", .inForce), ("pct-A", .inForce), ("pct-A/lit-a", .inForce), ("pct-A/lit-b", .inForce), ("pct-A/lit-c", .inForce), ("pct-A/lit-d", .inForce), ("pct-A/lit-e", .inForce), ("pct-B", .inForce), ("pct-B/lit-a", .inForce), ("pct-B/lit-b", .inForce), ("pct-B/lit-c", .inForce), ("pct-B/lit-d", .inForce), ("pct-C", .inForce), ("pct-C/lit-a", .inForce), ("pct-C/lit-b", .inForce), ("pct-C/lit-c", .inForce), ("pct-C/lit-d", .inForce), ("pct-D", .inForce), ("pct-D/lit-a", .inForce), ("pct-D/lit-b", .inForce), ("pct-D/lit-c", .inForce), ("pct-D/lit-d", .inForce)]⟩
+noncomputable def «lege-2022-367».a55 : Art := ⟨"56", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-8", .inForce)]⟩
+noncomputable def «lege-2022-367».a56 : Art := ⟨"57", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce)]⟩
+noncomputable def «lege-2022-367».a57 : Art := ⟨"58", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce), ("alin-2/lit-e", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a58 : Art := ⟨"59", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce)]⟩
+noncomputable def «lege-2022-367».a59 : Art := ⟨"60", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a60 : Art := ⟨"61", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a61 : Art := ⟨"62", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a62 : Art := ⟨"63", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a63 : Art := ⟨"64", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-4/lit-a", .inForce), ("alin-4/lit-b", .inForce), ("alin-4/lit-c", .inForce), ("alin-4/lit-d", .inForce), ("alin-4/lit-e", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-8", .inForce)]⟩
+noncomputable def «lege-2022-367».a64 : Art := ⟨"65", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a65 : Art := ⟨"66", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a66 : Art := ⟨"67", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-1/lit-g", .inForce), ("alin-1/lit-h", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-4/lit-a", .inForce), ("alin-4/lit-b", .inForce), ("alin-4/lit-c", .inForce), ("alin-4/lit-d", .inForce), ("alin-4/lit-e", .inForce), ("alin-4/lit-f", .inForce), ("alin-4/lit-g", .inForce), ("alin-5", .inForce), ("alin-5/lit-a", .inForce), ("alin-5/lit-b", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-8", .inForce), ("alin-9", .inForce), ("alin-10", .inForce), ("alin-11", .inForce), ("alin-12", .inForce)]⟩
+noncomputable def «lege-2022-367».a67 : Art := ⟨"68", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-7/lit-a", .inForce), ("alin-7/lit-b", .inForce), ("alin-7/lit-c", .inForce), ("alin-7/lit-d", .inForce), ("alin-7/lit-e", .inForce), ("alin-8", .inForce)]⟩
+noncomputable def «lege-2022-367».a68 : Art := ⟨"69", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a69 : Art := ⟨"70", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a70 : Art := ⟨"71", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-1/lit-g", .inForce), ("alin-1/lit-h", .inForce), ("alin-1/lit-i", .inForce), ("alin-1/lit-j", .inForce), ("alin-1/lit-k", .inForce), ("alin-1/lit-l", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a71 : Art := ⟨"72", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a72 : Art := ⟨"73", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a73 : Art := ⟨"74", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a74 : Art := ⟨"75", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a75 : Art := ⟨"76", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-3/lit-a", .inForce), ("alin-3/lit-b", .inForce), ("alin-3/lit-c", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a76 : Art := ⟨"77", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a77 : Art := ⟨"78", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a78 : Art := ⟨"79", .inForce, [("alin-1", .inForce), ("alin-1/pct-A", .inForce), ("alin-1/pct-A/lit-a", .inForce), ("alin-1/pct-A/lit-b", .inForce), ("alin-1/pct-A/lit-c", .inForce), ("alin-1/pct-A/lit-d", .inForce), ("alin-1/pct-B", .inForce), ("alin-1/pct-B/lit-a", .inForce), ("alin-1/pct-B/lit-b", .inForce), ("alin-1/pct-B/lit-c", .inForce), ("alin-1/pct-C", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a79 : Art := ⟨"80", .inForce, [("alin-0", .inForce), ("pct-A", .inForce), ("pct-A/lit-a", .inForce), ("pct-A/lit-b", .inForce), ("pct-A/lit-c", .inForce), ("pct-A/lit-d", .inForce), ("pct-A/lit-e", .inForce), ("pct-B", .inForce), ("pct-B/lit-a", .inForce), ("pct-B/lit-b", .inForce), ("pct-B/lit-c", .inForce), ("pct-B/lit-d", .inForce), ("pct-B/lit-e", .inForce)]⟩
+noncomputable def «lege-2022-367».a80 : Art := ⟨"81", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a81 : Art := ⟨"82", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a82 : Art := ⟨"83", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a83 : Art := ⟨"84", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a84 : Art := ⟨"85", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce), ("lit-d", .inForce), ("lit-e", .inForce), ("lit-f", .inForce), ("lit-g", .inForce), ("lit-h", .inForce), ("lit-i", .inForce), ("lit-j", .inForce), ("lit-k", .inForce), ("lit-l", .inForce), ("lit-m", .inForce)]⟩
+noncomputable def «lege-2022-367».a85 : Art := ⟨"86", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a86 : Art := ⟨"87", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a87 : Art := ⟨"88", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a88 : Art := ⟨"89", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a89 : Art := ⟨"90", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce)]⟩
+noncomputable def «lege-2022-367».a90 : Art := ⟨"91", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce)]⟩
+noncomputable def «lege-2022-367».a91 : Art := ⟨"92", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a92 : Art := ⟨"93", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-8", .inForce)]⟩
+noncomputable def «lege-2022-367».a93 : Art := ⟨"94", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a94 : Art := ⟨"95", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a95 : Art := ⟨"96", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a96 : Art := ⟨"97", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a97 : Art := ⟨"98", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-4/lit-a", .inForce), ("alin-4/lit-b", .inForce), ("alin-4/lit-c", .inForce), ("alin-4/lit-d", .inForce), ("alin-4/lit-e", .inForce), ("alin-5", .inForce), ("alin-5/lit-a", .inForce), ("alin-5/lit-b", .inForce), ("alin-5/lit-c", .inForce), ("alin-5/lit-d", .inForce), ("alin-5/lit-e", .inForce), ("alin-5/lit-f", .inForce), ("alin-5/lit-g", .inForce), ("alin-5/lit-h", .inForce), ("alin-5/lit-i", .inForce), ("alin-6", .inForce), ("alin-7", .inForce)]⟩
+noncomputable def «lege-2022-367».a98 : Art := ⟨"99", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a99 : Art := ⟨"100", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-5/lit-a", .inForce), ("alin-5/lit-b", .inForce), ("alin-5/lit-c", .inForce), ("alin-5/lit-d", .inForce), ("alin-5/lit-e", .inForce), ("alin-5^1", .inForce), ("alin-5^2", .inForce), ("alin-5^3", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a100 : Art := ⟨"101", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a101 : Art := ⟨"102", .inForce, [("alin-1", .inForce), ("alin-1/pct-A", .inForce), ("alin-1/pct-A/lit-a", .inForce), ("alin-1/pct-A/lit-b", .inForce), ("alin-1/pct-A/lit-c", .inForce), ("alin-1/pct-A/lit-d", .inForce), ("alin-1/pct-A/lit-e", .inForce), ("alin-1/pct-A/lit-f", .inForce), ("alin-1/pct-A/lit-g", .inForce), ("alin-1/pct-B", .inForce), ("alin-1/pct-B/lit-a", .inForce), ("alin-1/pct-B/lit-a/pct-1", .inForce), ("alin-1/pct-B/lit-a/pct-2", .inForce), ("alin-1/pct-B/lit-a/pct-3", .inForce), ("alin-1/pct-B/lit-a/pct-4", .inForce), ("alin-1/pct-B/lit-a/pct-5", .inForce), ("alin-1/pct-B/lit-b", .inForce), ("alin-1/pct-B/lit-c", .inForce), ("alin-1/pct-B/lit-d", .inForce), ("alin-1/pct-B/lit-e", .inForce), ("alin-1/pct-B/lit-f", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a102 : Art := ⟨"103", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a103 : Art := ⟨"104", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a104 : Art := ⟨"105", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a105 : Art := ⟨"106", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a106 : Art := ⟨"107", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2^1", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a107 : Art := ⟨"108", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a108 : Art := ⟨"109", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a109 : Art := ⟨"110", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce), ("alin-2/lit-e", .inForce), ("alin-2/lit-f", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-8", .inForce), ("alin-9", .inForce)]⟩
+noncomputable def «lege-2022-367».a110 : Art := ⟨"111", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a111 : Art := ⟨"112", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a112 : Art := ⟨"113", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-5/lit-a", .inForce), ("alin-5/lit-b", .inForce), ("alin-5/lit-c", .inForce)]⟩
+noncomputable def «lege-2022-367».a113 : Art := ⟨"114", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a114 : Art := ⟨"115", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a115 : Art := ⟨"116", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a116 : Art := ⟨"117", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce)]⟩
+noncomputable def «lege-2022-367».a117 : Art := ⟨"118", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a118 : Art := ⟨"119", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a119 : Art := ⟨"120", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a120 : Art := ⟨"121", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a121 : Art := ⟨"122", .inForce, [("alin-1", .inForce), ("alin-2", .repealed)]⟩
+noncomputable def «lege-2022-367».a122 : Art := ⟨"123", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a123 : Art := ⟨"124", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a124 : Art := ⟨"125", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a125 : Art := ⟨"126", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce), ("lit-d", .inForce), ("lit-e", .inForce), ("lit-f", .inForce), ("lit-g", .inForce)]⟩
+noncomputable def «lege-2022-367».a126 : Art := ⟨"127", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a127 : Art := ⟨"128", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a128 : Art := ⟨"129", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a129 : Art := ⟨"130", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce)]⟩
+noncomputable def «lege-2022-367».a130 : Art := ⟨"131", .inForce, [("alin-0", .inForce), ("lit-a", .inForce), ("lit-b", .inForce), ("lit-c", .inForce), ("lit-d", .inForce)]⟩
+noncomputable def «lege-2022-367».a131 : Art := ⟨"132", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a132 : Art := ⟨"133", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a133 : Art := ⟨"134", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce)]⟩
+noncomputable def «lege-2022-367».a134 : Art := ⟨"135", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a135 : Art := ⟨"136", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a136 : Art := ⟨"137", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a137 : Art := ⟨"138", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a138 : Art := ⟨"139", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a139 : Art := ⟨"140", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a140 : Art := ⟨"141", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a141 : Art := ⟨"142", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a142 : Art := ⟨"143", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a143 : Art := ⟨"144", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a144 : Art := ⟨"145", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a145 : Art := ⟨"146", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a146 : Art := ⟨"147", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .repealed)]⟩
+noncomputable def «lege-2022-367».a147 : Art := ⟨"148", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a148 : Art := ⟨"149", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a149 : Art := ⟨"150", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a150 : Art := ⟨"151", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a151 : Art := ⟨"152", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a152 : Art := ⟨"153", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a153 : Art := ⟨"154", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a154 : Art := ⟨"155", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-5/lit-a", .inForce), ("alin-5/lit-b", .inForce), ("alin-5/lit-c", .inForce), ("alin-6", .inForce), ("alin-7", .inForce), ("alin-8", .inForce), ("alin-9", .inForce)]⟩
+noncomputable def «lege-2022-367».a155 : Art := ⟨"156", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a156 : Art := ⟨"157", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a157 : Art := ⟨"158", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a158 : Art := ⟨"159", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a159 : Art := ⟨"160", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a160 : Art := ⟨"161", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a161 : Art := ⟨"162", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a162 : Art := ⟨"163", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a163 : Art := ⟨"164", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a164 : Art := ⟨"165", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a165 : Art := ⟨"166", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a166 : Art := ⟨"167", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a167 : Art := ⟨"168", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a168 : Art := ⟨"169", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a169 : Art := ⟨"170", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a170 : Art := ⟨"171", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a171 : Art := ⟨"172", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a172 : Art := ⟨"173", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a173 : Art := ⟨"174", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a174 : Art := ⟨"175", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-1/lit-g", .inForce), ("alin-1/lit-h", .inForce), ("alin-1/lit-i", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-367».a175 : Art := ⟨"176", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-367».a176 : Art := ⟨"177", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a177 : Art := ⟨"178", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a178 : Art := ⟨"179", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a179 : Art := ⟨"180", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a180 : Art := ⟨"181", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2^1", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a181 : Art := ⟨"182", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a182 : Art := ⟨"183", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce)]⟩
+noncomputable def «lege-2022-367».a183 : Art := ⟨"184", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce)]⟩
+noncomputable def «lege-2022-367».a184 : Art := ⟨"185", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a185 : Art := ⟨"186", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a186 : Art := ⟨"187", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-367».a187 : Art := ⟨"188", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».a188 : Art := ⟨"189", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-367».act : Act := ⟨"lege-2022-367", .inForce, 2022, [«lege-2022-367».a0, «lege-2022-367».a1, «lege-2022-367».a2, «lege-2022-367».a3, «lege-2022-367».a4, «lege-2022-367».a5, «lege-2022-367».a6, «lege-2022-367».a7, «lege-2022-367».a8, «lege-2022-367».a9, «lege-2022-367».a10, «lege-2022-367».a11, «lege-2022-367».a12, «lege-2022-367».a13, «lege-2022-367».a14, «lege-2022-367».a15, «lege-2022-367».a16, «lege-2022-367».a17, «lege-2022-367».a18, «lege-2022-367».a19, «lege-2022-367».a20, «lege-2022-367».a21, «lege-2022-367».a22, «lege-2022-367».a23, «lege-2022-367».a24, «lege-2022-367».a25, «lege-2022-367».a26, «lege-2022-367».a27, «lege-2022-367».a28, «lege-2022-367».a29, «lege-2022-367».a30, «lege-2022-367».a31, «lege-2022-367».a32, «lege-2022-367».a33, «lege-2022-367».a34, «lege-2022-367».a35, «lege-2022-367».a36, «lege-2022-367».a37, «lege-2022-367».a38, «lege-2022-367».a39, «lege-2022-367».a40, «lege-2022-367».a41, «lege-2022-367».a42, «lege-2022-367».a43, «lege-2022-367».a44, «lege-2022-367».a45, «lege-2022-367».a46, «lege-2022-367».a47, «lege-2022-367».a48, «lege-2022-367».a49, «lege-2022-367».a50, «lege-2022-367».a51, «lege-2022-367».a52, «lege-2022-367».a53, «lege-2022-367».a54, «lege-2022-367».a55, «lege-2022-367».a56, «lege-2022-367».a57, «lege-2022-367».a58, «lege-2022-367».a59, «lege-2022-367».a60, «lege-2022-367».a61, «lege-2022-367».a62, «lege-2022-367».a63, «lege-2022-367».a64, «lege-2022-367».a65, «lege-2022-367».a66, «lege-2022-367».a67, «lege-2022-367».a68, «lege-2022-367».a69, «lege-2022-367».a70, «lege-2022-367».a71, «lege-2022-367».a72, «lege-2022-367».a73, «lege-2022-367».a74, «lege-2022-367».a75, «lege-2022-367».a76, «lege-2022-367».a77, «lege-2022-367».a78, «lege-2022-367».a79, «lege-2022-367».a80, «lege-2022-367».a81, «lege-2022-367».a82, «lege-2022-367».a83, «lege-2022-367».a84, «lege-2022-367».a85, «lege-2022-367».a86, «lege-2022-367».a87, «lege-2022-367».a88, «lege-2022-367».a89, «lege-2022-367».a90, «lege-2022-367».a91, «lege-2022-367».a92, «lege-2022-367».a93, «lege-2022-367».a94, «lege-2022-367».a95, «lege-2022-367».a96, «lege-2022-367».a97, «lege-2022-367».a98, «lege-2022-367».a99, «lege-2022-367».a100, «lege-2022-367».a101, «lege-2022-367».a102, «lege-2022-367».a103, «lege-2022-367».a104, «lege-2022-367».a105, «lege-2022-367».a106, «lege-2022-367».a107, «lege-2022-367».a108, «lege-2022-367».a109, «lege-2022-367».a110, «lege-2022-367».a111, «lege-2022-367».a112, «lege-2022-367».a113, «lege-2022-367».a114, «lege-2022-367».a115, «lege-2022-367».a116, «lege-2022-367».a117, «lege-2022-367».a118, «lege-2022-367».a119, «lege-2022-367».a120, «lege-2022-367».a121, «lege-2022-367».a122, «lege-2022-367».a123, «lege-2022-367».a124, «lege-2022-367».a125, «lege-2022-367».a126, «lege-2022-367».a127, «lege-2022-367».a128, «lege-2022-367».a129, «lege-2022-367».a130, «lege-2022-367».a131, «lege-2022-367».a132, «lege-2022-367».a133, «lege-2022-367».a134, «lege-2022-367».a135, «lege-2022-367».a136, «lege-2022-367».a137, «lege-2022-367».a138, «lege-2022-367».a139, «lege-2022-367».a140, «lege-2022-367».a141, «lege-2022-367».a142, «lege-2022-367».a143, «lege-2022-367».a144, «lege-2022-367».a145, «lege-2022-367».a146, «lege-2022-367».a147, «lege-2022-367».a148, «lege-2022-367».a149, «lege-2022-367».a150, «lege-2022-367».a151, «lege-2022-367».a152, «lege-2022-367».a153, «lege-2022-367».a154, «lege-2022-367».a155, «lege-2022-367».a156, «lege-2022-367».a157, «lege-2022-367».a158, «lege-2022-367».a159, «lege-2022-367».a160, «lege-2022-367».a161, «lege-2022-367».a162, «lege-2022-367».a163, «lege-2022-367».a164, «lege-2022-367».a165, «lege-2022-367».a166, «lege-2022-367».a167, «lege-2022-367».a168, «lege-2022-367».a169, «lege-2022-367».a170, «lege-2022-367».a171, «lege-2022-367».a172, «lege-2022-367».a173, «lege-2022-367».a174, «lege-2022-367».a175, «lege-2022-367».a176, «lege-2022-367».a177, «lege-2022-367».a178, «lege-2022-367».a179, «lege-2022-367».a180, «lege-2022-367».a181, «lege-2022-367».a182, «lege-2022-367».a183, «lege-2022-367».a184, «lege-2022-367».a185, «lege-2022-367».a186, «lege-2022-367».a187, «lege-2022-367».a188]⟩
+
+noncomputable def «lege-2022-368».act : Act := ⟨"lege-2022-368", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-369».act : Act := ⟨"lege-2022-369", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-370».act : Act := ⟨"lege-2022-370", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-371».act : Act := ⟨"lege-2022-371", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-372».act : Act := ⟨"lege-2022-372", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-373».act : Act := ⟨"lege-2022-373", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-374».act : Act := ⟨"lege-2022-374", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-375».act : Act := ⟨"lege-2022-375", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-376».act : Act := ⟨"lege-2022-376", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-377».act : Act := ⟨"lege-2022-377", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-378».act : Act := ⟨"lege-2022-378", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-379».a0 : Art := ⟨"unic", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-379».act : Act := ⟨"lege-2022-379", .inForce, 2022, [«lege-2022-379».a0]⟩
+
+noncomputable def «lege-2022-380».a0 : Art := ⟨"1", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-380».a1 : Art := ⟨"2", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-380».act : Act := ⟨"lege-2022-380", .inForce, 2022, [«lege-2022-380».a0, «lege-2022-380».a1]⟩
+
+noncomputable def «lege-2022-382».act : Act := ⟨"lege-2022-382", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-383».a0 : Art := ⟨"1", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-383».a1 : Art := ⟨"2", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-1/lit-g", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-383».a2 : Art := ⟨"3", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce)]⟩
+noncomputable def «lege-2022-383».a3 : Art := ⟨"4", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce)]⟩
+noncomputable def «lege-2022-383».a4 : Art := ⟨"5", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-383».a5 : Art := ⟨"6", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-383».a6 : Art := ⟨"7", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-1/lit-c", .inForce), ("alin-1/lit-d", .inForce), ("alin-1/lit-e", .inForce), ("alin-1/lit-f", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-383».a7 : Art := ⟨"8", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-383».a8 : Art := ⟨"9", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-383».a9 : Art := ⟨"10", .inForce, [("alin-1", .inForce), ("alin-1/lit-a", .inForce), ("alin-1/lit-b", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-2/lit-d", .inForce), ("alin-2/lit-e", .inForce), ("alin-2/lit-f", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-383».a10 : Art := ⟨"11", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce), ("alin-6", .inForce), ("alin-7", .inForce)]⟩
+noncomputable def «lege-2022-383».a11 : Art := ⟨"12", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-383».a12 : Art := ⟨"13", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-383».a13 : Art := ⟨"14", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-383».a14 : Art := ⟨"15", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-383».a15 : Art := ⟨"16", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-2/lit-a", .inForce), ("alin-2/lit-b", .inForce), ("alin-2/lit-c", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-383».a16 : Art := ⟨"17", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce), ("alin-4", .inForce), ("alin-5", .inForce)]⟩
+noncomputable def «lege-2022-383».a17 : Art := ⟨"18", .inForce, [("alin-1", .inForce), ("alin-2", .inForce)]⟩
+noncomputable def «lege-2022-383».a18 : Art := ⟨"19", .inForce, [("alin-0", .inForce)]⟩
+noncomputable def «lege-2022-383».a19 : Art := ⟨"20", .inForce, [("alin-1", .inForce), ("alin-2", .inForce), ("alin-3", .inForce)]⟩
+noncomputable def «lege-2022-383».a20 : Art := ⟨"21", .inForce, [("alin-0", .inForce), ("pct-1", .inForce), ("pct-2", .inForce), ("pct-3", .inForce), ("pct-4", .inForce), ("pct-5", .inForce)]⟩
+noncomputable def «lege-2022-383».act : Act := ⟨"lege-2022-383", .inForce, 2022, [«lege-2022-383».a0, «lege-2022-383».a1, «lege-2022-383».a2, «lege-2022-383».a3, «lege-2022-383».a4, «lege-2022-383».a5, «lege-2022-383».a6, «lege-2022-383».a7, «lege-2022-383».a8, «lege-2022-383».a9, «lege-2022-383».a10, «lege-2022-383».a11, «lege-2022-383».a12, «lege-2022-383».a13, «lege-2022-383».a14, «lege-2022-383».a15, «lege-2022-383».a16, «lege-2022-383».a17, «lege-2022-383».a18, «lege-2022-383».a19, «lege-2022-383».a20]⟩
+
+noncomputable def «lege-2022-384».act : Act := ⟨"lege-2022-384", .spent, 2022, []⟩
+
+noncomputable def «lege-2022-385».act : Act := ⟨"lege-2022-385", .spent, 2022, []⟩
+
+end RoLaw.S.lege_2022

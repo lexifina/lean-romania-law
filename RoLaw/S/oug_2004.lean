@@ -1,0 +1,13 @@
+import RoLaw.S.oug_2004.P0
+import RoLaw.Kernel.Index
+
+namespace RoLaw.S.oug_2004
+open RoLaw
+
+/-- Every act of kind `oug` of 2004 held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«oug-2004-1».act, «oug-2004-2».act, «oug-2004-4».act, «oug-2004-5».act, «oug-2004-6».act, «oug-2004-7».act, «oug-2004-8».act, «oug-2004-9».act, «oug-2004-10».act, «oug-2004-11».act, «oug-2004-12».act, «oug-2004-14».act, «oug-2004-15».act, «oug-2004-16».act, «oug-2004-17».act, «oug-2004-18».act, «oug-2004-19».act, «oug-2004-20».act, «oug-2004-21».act, «oug-2004-23».act, «oug-2004-24».act, «oug-2004-25».act, «oug-2004-26».act, «oug-2004-27».act, «oug-2004-28».act, «oug-2004-29».act, «oug-2004-31».act, «oug-2004-32».act, «oug-2004-33».act, «oug-2004-34».act, «oug-2004-35».act, «oug-2004-36».act, «oug-2004-37».act, «oug-2004-38».act, «oug-2004-39».act, «oug-2004-40».act, «oug-2004-41».act, «oug-2004-43».act, «oug-2004-44».act, «oug-2004-45».act, «oug-2004-46».act, «oug-2004-47».act, «oug-2004-48».act, «oug-2004-49».act, «oug-2004-50».act, «oug-2004-51».act, «oug-2004-52».act, «oug-2004-53».act, «oug-2004-54».act, «oug-2004-55».act, «oug-2004-56».act, «oug-2004-58».act, «oug-2004-59».act, «oug-2004-61».act, «oug-2004-62».act, «oug-2004-64».act, «oug-2004-65».act, «oug-2004-66».act, «oug-2004-67».act, «oug-2004-68».act, «oug-2004-69».act, «oug-2004-71».act, «oug-2004-72».act, «oug-2004-73».act, «oug-2004-74».act, «oug-2004-75».act, «oug-2004-77».act, «oug-2004-78».act, «oug-2004-79».act, «oug-2004-80».act, «oug-2004-81».act, «oug-2004-82».act, «oug-2004-83».act, «oug-2004-84».act, «oug-2004-85».act, «oug-2004-86».act, «oug-2004-87».act, «oug-2004-88».act, «oug-2004-89».act, «oug-2004-90».act, «oug-2004-91».act, «oug-2004-92».act, «oug-2004-93».act, «oug-2004-96».act, «oug-2004-98».act, «oug-2004-99».act, «oug-2004-101».act, «oug-2004-102».act, «oug-2004-103».act, «oug-2004-104».act, «oug-2004-105».act, «oug-2004-106».act, «oug-2004-107».act, «oug-2004-108».act, «oug-2004-110».act, «oug-2004-111».act, «oug-2004-112».act, «oug-2004-113».act, «oug-2004-114».act, «oug-2004-115».act, «oug-2004-116».act, «oug-2004-118».act, «oug-2004-119».act, «oug-2004-122».act, «oug-2004-124».act, «oug-2004-125».act, «oug-2004-126».act, «oug-2004-128».act, «oug-2004-129».act, «oug-2004-130».act, «oug-2004-132».act, «oug-2004-133».act, «oug-2004-134».act, «oug-2004-136».act, «oug-2004-137».act, «oug-2004-138».act, «oug-2004-140».act, «oug-2004-141».act, «oug-2004-142».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete RoLaw.S.oug_2004.cat : RoLaw.Act under RoLaw.S.oug_2004
+
+end RoLaw.S.oug_2004
