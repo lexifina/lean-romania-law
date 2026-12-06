@@ -4,34 +4,38 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in Romanian l
 
 ## 1. Where the faults are
 
-### Faults by part of the law
+> Old taxonomy: the repository's own families, kinds and bases, unchanged. A new taxonomy has so far been applied to US federal law only.
 
-Ordinances (OG) have the highest rate, 41.3 per 1,000; codes (coduri) the lowest, 6.0.
+### Faults by part of the law (old taxonomy)
 
-![Faults by part of the law](01-part.png)
+Laws (legi) hold the most faults (3,003), then emergency ordinances (2,867) and ordinances (1,036); by rate ordinances lead, at 41.3 per 1,000.
 
-### Faults by family and part of the law
+![Faults by part of the law (old taxonomy)](01-part.png)
 
-Currency faults set the rate: 32.7 per 1,000 in ordinances. Reference faults are densest in emergency ordinances (7.1); logic faults are rare everywhere.
+### Faults by family and part of the law (old taxonomy)
 
-![Faults by family and part of the law](02-fampart.png)
+5,072 of the 7,144 faults are currency faults (71%) and 1,436 reference faults; emergency ordinances hold the most currency faults (2,149). By rate, currency faults are densest in ordinances (32.7 per 1,000).
+
+![Faults by family and part of the law (old taxonomy)](02-fampart.png)
 
 ## 2. What kind of fault
 
-### Family × kind, by how the fault is known
+> Old taxonomy: the repository's own families, kinds and bases, unchanged. A new taxonomy has so far been applied to US federal law only.
+
+### Family × kind, by how the fault is known (old taxonomy)
 
 Only reference and structure faults are proved. expired is the largest kind (2,035); every text, logic and currency fault but former-currency amounts rests on reading.
 
-![Family × kind, by how the fault is known](03-matrix.png)
+![Family × kind, by how the fault is known (old taxonomy)](03-matrix.png)
 
-### Logic faults by kind and part of the law
+### Logic faults by kind and part of the law (old taxonomy)
 
 23 logic faults in 4 kinds; emergency ordinances hold 11 of them.
 
-![Logic faults by kind and part of the law](04-logic.png)
+![Logic faults by kind and part of the law (old taxonomy)](04-logic.png)
 
-### Where proofs are possible
+### Where proofs are possible (old taxonomy)
 
 20% of faults are proved: 92% of reference faults and every structure fault, and no text, logic or currency fault.
 
-![Where proofs are possible](05-proof.png)
+![Where proofs are possible (old taxonomy)](05-proof.png)
